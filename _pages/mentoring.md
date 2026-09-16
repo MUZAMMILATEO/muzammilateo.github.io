@@ -22,12 +22,16 @@ My mentoring emphasises **scientific independence**, **reproducible code practic
 
 | Student | Level | Period | Topic | Host Institution | Status |
 |----------|--------|---------|--------|------------------|---------|
-| **#STU_06** | MSc (TG) | 2026 - Ongoing | *Title is to be decided* | Princess Máxima Centre / University of Twente | Ongoing |
-| **#STU_05** | MSc (TG) | 2025 - 2026 | *Development of automatic segmentation model to get 3D bone models out of MRI scans for pediatric neuroblastoma patients* | Princess Máxima Centre / University of Twente | Ongoing |
-| **#STU_04** | MSc (TG) | 2025 - 2026 | *Development of spatial computing workflow for paediatric surgical navigation using mixed-reality integration at the PMC* | Princess Máxima Centre / University of Twente | Completed |
-| **#STU_03** | MSc (TG) | 2025 - 2026 | *Spatial computing for paediatric chest-wall tumour localisation: comparative study between HoloLens 2 and Apple Vision Pro* | Princess Máxima Centre / University of Twente | Completed |
-| **#STU_02** | MSc (TG) | 2024 - 2025 | *A standardised workflow for 3D lung models to support thoracic surgery planning using 3D Slicer* | Netherlands Cancer Institute / University of Twente | Completed |
-| **#STU_01** | MSc (TG) | 2024 - 2025 | *Development of a robust pipeline for 3D segmentation and registration of pulmonary structures for image-guided thoracic surgery* | Princess Máxima Centre / University of Twente | Completed |
+| **Bob Visser** | MSc (XX) | 2027 | *Title is to be decided* | Erasmus University Medical Center | Ongoing |
+| **Mila Smit** | MSc (TG) | 2026 | *Title is to be decided* | Princess Máxima Centre / University of Twente | Ongoing |
+| **Pim Jansen** | MSc (BE) | 2026 | *Deep learning-based transnasal endoscopy: benchmarking architectures, geometry-aware losses, and temporal tracking* | University of Twente | Ongoing |
+| **Karim Hassanu** | MSc (BE) | 2026 | *Depth-assisted monocular visual odometry on nasal-endoscopic videos from head and neck oncology* | University of Twente | Ongoing |
+| **Stef Berendsen** | MSc (TG) | 2026 | *Analysing the accuracy and precision of a novel electromagnetic tracking system in an automated and accessible setup* | Princess Máxima Centre / University of Twente | Completed |
+| **Alieke Mulder** | MSc (TG) | 2026 | *Development of automatic segmentation model to get 3D bone models out of MRI scans for pediatric neuroblastoma patients* | Princess Máxima Centre / University of Twente | Completed |
+| **Maurits Barkel** | MSc (TG) | 2025 | *Automatic MRI-based pelvic bone segmentation for intraoperative registration in paediatric oncologic surgery* | Princess Máxima Centre / University of Twente | Completed |
+| **Joris de Vries** | MSc (TG) | 2025 | *Extended reality for pediatric chest wall tumor localization: A user-centered comparative study of HoloLens 2 and Apple Vision Pro* | Princess Máxima Centre / University of Twente | Completed |
+| **Daan ter Stal** | MSc (TG) | 2025 | *3D Reconstruction of neuroblastoma: translating 2D Pathology to a preoperative 3D model* | Princess Máxima Centre / University of Twente | Completed |
+| **Rick Sijben** | MSc (TG) | 2025 | *A standardised workflow for 3D lung models to support thoracic surgery planning using 3D Slicer* | Netherlands Cancer Institute / University of Twente | Completed |
 
 ### Mentoring Scope
 - Guidance on **experimental design**, **deep-learning pipelines**, and **3D medical image reconstruction**.  
