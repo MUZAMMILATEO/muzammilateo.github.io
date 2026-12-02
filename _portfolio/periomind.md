@@ -1,3 +1,4 @@
+
 ---
 layout: single
 title: "PerioMind — AI for Periodontal Imaging"
@@ -6,9 +7,6 @@ collection: portfolio
 permalink: /portfolio/periomind/
 author_profile: true
 ---
-
-
-
 
 ## Human-in-the-Loop AI for Periodontal Imaging and Dental Education
 
@@ -20,9 +18,8 @@ The project explores how artificial intelligence can support dental imaging rese
 
 <div style="margin: 25px 0;">
   <video controls playsinline preload="none"
-       poster="{{ site.baseurl }}/images/thumbnail00.png"
-       style="width: 100%; border-radius: 8px; background: #101820;">
-
+         poster="{{ site.baseurl }}/images/thumbnail00.png"
+         style="width: 100%; border-radius: 8px; background: #101820;">
     <source src="{{ site.baseurl }}/assets/videos/PerioMind_Clean_Audio.mp4"
             type="video/mp4">
     Your browser does not support HTML5 video.
@@ -53,6 +50,6 @@ The computational framework integrates:
 
 ## Research and Educational Relevance
 
-PerioMind provides a foundation for investigating explainable and human-guided AI in dental imaging, quantitative periodontal assessment, and interactive dental education.
+PerioMind provides a foundation for investigating human-guided AI in dental imaging, quantitative periodontal assessment, and interactive dental education.
 
 *This software is a research and educational prototype and has not been clinically validated for diagnostic use.*
