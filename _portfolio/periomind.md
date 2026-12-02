@@ -8,6 +8,7 @@ author_profile: true
 ---
 
 
+
 ## Human-in-the-Loop AI for Periodontal Imaging and Dental Education
 
 **PerioMind** is an AI-assisted periodontal imaging workstation that integrates deep learning, transformer-based anatomical landmark detection, interactive annotation, and quantitative radiographic assessment within a unified software environment.
