@@ -1,11 +1,13 @@
 
 ---
+layout: single
 title: "PerioMind — AI for Periodontal Imaging"
 excerpt: "Human-in-the-loop AI for periodontal imaging, quantitative bone-loss assessment, and dental education.<br/><img src='/images/thumbnail00.png' alt='PerioMind workstation'>"
 collection: portfolio
 permalink: /portfolio/periomind/
 author_profile: true
 ---
+
 
 
 
