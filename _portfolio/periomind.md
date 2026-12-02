@@ -1,11 +1,12 @@
 
 ---
 title: "PerioMind — AI for Periodontal Imaging"
-excerpt: "A human-in-the-loop AI workstation for periodontal image analysis, radiographic bone-loss assessment, and dental education."
+excerpt: "Human-in-the-loop AI for periodontal imaging, quantitative bone-loss assessment, and dental education.<br/><img src='/images/thumbnail00.png' alt='PerioMind workstation'>"
 collection: portfolio
 permalink: /portfolio/periomind/
 author_profile: true
 ---
+
 
 ## Human-in-the-Loop AI for Periodontal Imaging and Dental Education
 
@@ -17,7 +18,9 @@ The project explores how artificial intelligence can support dental imaging rese
 
 <div style="margin: 25px 0;">
   <video controls playsinline preload="none"
-         style="width: 100%; border-radius: 8px; background: #101820;">
+       poster="{{ site.baseurl }}/images/thumbnail00.png"
+       style="width: 100%; border-radius: 8px; background: #101820;">
+
     <source src="{{ site.baseurl }}/assets/videos/periomind-demo.mp4"
             type="video/mp4">
     Your browser does not support HTML5 video.
