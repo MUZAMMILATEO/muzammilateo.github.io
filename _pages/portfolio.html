@@ -9,25 +9,19 @@ author_profile: true
 {% include base_path %}
 
 <p>
-  Selected research and software development projects in
-  artificial intelligence, biomedical imaging, computational
-  biology, and multimodal data analysis.
+Selected research and software development projects in
+artificial intelligence, biomedical imaging, computational
+biology, and multimodal data analysis.
 </p>
 
-<h2>Featured Project</h2>
-
 {% for post in site.portfolio %}
-  {% if post.url == "/portfolio/periomind/" %}
+  {% if post.title contains "PerioMind" %}
     {% include archive-single.html %}
   {% endif %}
 {% endfor %}
 
-<hr>
-
-<h2>Other Research & Development Projects</h2>
-
 {% for post in site.portfolio %}
-  {% unless post.url == "/portfolio/periomind/" or post.title == "Portfolio item number 1" %}
+  {% unless post.title contains "PerioMind" or post.title == "Portfolio item number 1" %}
     {% include archive-single.html %}
   {% endunless %}
 {% endfor %}
