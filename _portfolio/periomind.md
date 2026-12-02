@@ -1,4 +1,3 @@
-
 ---
 layout: single
 title: "PerioMind — AI for Periodontal Imaging"
@@ -24,7 +23,7 @@ The project explores how artificial intelligence can support dental imaging rese
        poster="{{ site.baseurl }}/images/thumbnail00.png"
        style="width: 100%; border-radius: 8px; background: #101820;">
 
-    <source src="{{ site.baseurl }}/assets/videos/periomind-demo.mp4"
+    <source src="{{ site.baseurl }}/assets/videos/PerioMind_Clean_Audio.mp4"
             type="video/mp4">
     Your browser does not support HTML5 video.
   </video>
