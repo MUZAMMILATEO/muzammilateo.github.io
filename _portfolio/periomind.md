@@ -1,4 +1,3 @@
-
 ---
 layout: single
 title: "PerioMind — AI for Periodontal Imaging"
